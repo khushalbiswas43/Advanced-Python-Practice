@@ -1,0 +1,8 @@
+order_id,customer_name,city,product,category,quantity,price_per_unit,discount_percent,order_date,delivery_date,payment_mode,order_status,rating
+11,Ananya Roy,Kolkata,Study Table,Furniture,1,15000,25,01-02-2025,NULL,Credit Card,Pending,NULL
+12,Vikram Patel,Surat,Mixer Grinder,Appliances,1,4200,5,03-02-2025,06-02-2025,UPI,Delivered,4
+13,Khushal Biswas,Bangalore,Notebook,Stationery,1,8,0,21-01-2025,22-01-2025,UPI,Delivered,3
+1,Dr Amit,Delhi,Laptop,Electronics,1,65101,10,05-01-2025,08-01-2025,Credit Card,Delivered,5
+2,Neha Verma,Mumbai,Headphones,Electronics,2,2500,0,10-01-2025,12-01-2025,UPI,Cancelled,4
+3,Rahul Khan,Delhi,Office Chair,Furniture,1,12000,15,12-01-2025,20-01-2025,Debit Card,Delivered,5
+
